@@ -6,3 +6,4 @@
 * [外部变量与作用域](https://github.com/if-information/share/wiki/%E5%A4%96%E9%83%A8%E5%8F%98%E9%87%8F%E4%B8%8E%E4%BD%9C%E7%94%A8%E5%9F%9F)
 * [深入理解外部变量](https://github.com/if-information/share/wiki/%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E5%A4%96%E9%83%A8%E5%8F%98%E9%87%8F)
 * [结构体](https://github.com/if-information/share/wiki/%E7%BB%93%E6%9E%84%E4%BD%93)
+* [深入理解静态变量]()
