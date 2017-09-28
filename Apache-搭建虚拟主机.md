@@ -9,7 +9,7 @@ Include /private/etc/apache2/extra/httpd-vhosts.conf  #  删除行首的 # , 打
 ```
 
 设置目录的权限, 我们把虚拟主机的根目录都放在 /Library/WebServer/ 下, 因此修改一下 /Library/WebServer/ 的权限, 否则访问虚拟主机时会报 403 Forbidden 错误
-```C
+```c
 #
 # DocumentRoot: The directory out of which you will serve your
 # documents. By default, all requests are taken from this directory, but
